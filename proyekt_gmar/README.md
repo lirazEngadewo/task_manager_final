@@ -1,40 +1,43 @@
-# Task Manager Application
+# Task Manager Application - Final Project
 
 ## Description
-A React 19 task management application built as a course final project. Demonstrates component composition, state management with useState/useEffect, and LocalStorage persistence for tasks.
+A full-featured task management application built with **React 19** and **Vite**. This project demonstrates core React concepts including functional components, state management using hooks (`useState`, `useEffect`), props flow, and data persistence using LocalStorage.
 
 ## Features
-- ✅ Add, edit, delete, and toggle tasks
-- ✅ Filter tasks (All, Active, Completed)
-- ✅ View count of active tasks
-- ✅ Data persists across browser sessions (LocalStorage)
-- ✅ Responsive layout with accessible focus states
+- ✅ **Core CRUD**: Add new tasks, edit existing descriptions, delete tasks, and toggle completion status.
+- ✅ **Filtering System**: Filter tasks by "All", "Active" (incomplete), and "Completed". The active filter is visually highlighted.
+- ✅ **Task Counter**: Real-time display of remaining active tasks.
+- ✅ **Data Persistence**: Tasks are saved to `LocalStorage` and restored automatically upon page refresh.
+- ✅ **UX Improvements**: Support for the `Enter` key to save edits and add tasks.
+- ✅ **Responsive Design**: A mobile-first approach ensuring the app works perfectly on mobile, tablet, and desktop.
+- ✅ **Bonus Feature**: "Clear Completed" button to remove all finished tasks at once.
 
 ## Installation Instructions
 1) Install dependencies: npm install
-2) Start the dev server: npm run dev (open the shown localhost URL, defaults to 5173)
+2) Start the dev server: npm run dev 
 3) Build for production: npm run build
 4) Preview production build: npm run preview
 
 ## How to Use
-1) Add a task using the input and Add button
-2) Toggle completion with the checkbox
-3) Edit a task via the Edit button (Save or Cancel to exit)
-4) Delete a task with the Delete button
-5) Switch filters: All / Active / Completed
-6) Refresh the page to confirm tasks persist via LocalStorage
+1. Add a Task: Type your task in the input field and click Add or press Enter.
+2. Complete/Undo: Click the checkbox next to a task to toggle its completion status.
+3. Edit: Click the Edit button to modify a task's text. Save by clicking Save or pressing Enter.
+4. Delete: Click the Delete button to remove a task permanently.
+5. Filter: Use the All, Active, and Completed buttons to filter your list.
+6. Bulk Action: Use the Clear Completed button at the bottom to remove all finished tasks at once.
+7. Persistence: Your tasks are automatically saved to LocalStorage—feel free to refresh the page!
 
 ## Component List with Responsibilities
 | Component | Responsibility |
 | --- | --- |
-| App | Owns all state (tasks, filter, editingId) and handlers; passes props to children |
-| Header | Displays title/subtitle |
-| TaskInput | Captures new task text and invokes add handler |
-| FilterBar | Shows filter buttons and updates current filter |
-| TaskCounter | Displays active (incomplete) task count |
-| TaskList | Applies filter and renders list or empty state |
-| TaskItem | Renders a task in view/edit modes; handles toggle/edit/delete actions |
-| main.jsx | Entry point; mounts App inside StrictMode |
+| **App** | Main controller: Manages global state (tasks, filter, editingId), **LocalStorage synchronization**, and the **"Clear Completed" bonus logic**. |
+| **Header** | Displays the application title and themed subtitle. |
+| **TaskInput** | Captures new task text, performs trimming validation, and invokes the add handler. |
+| **FilterBar** | Controls the application's view state by switching between 'All', 'Active', and 'Completed'. |
+| **TaskCounter** | Displays the real-time count of active (incomplete) tasks. |
+| **TaskList** | Orchestrator: Applies filter logic to the tasks array and renders the list. |
+| **TaskItem** | Handles individual task UI, **manages its own internal editing state**, and triggers toggle/edit/delete events. |
+| **main.jsx** | Entry point: Mounts the App component within React StrictMode. |
 
 ## Technology Stack (optional)
 - React 19 with Vite
@@ -50,5 +53,5 @@ A React 19 task management application built as a course final project. Demonstr
 - Modern evergreen browsers (Chrome, Firefox, Safari, Edge, latest two versions)
 
 ## Author and Date (optional)
-- Author: Project team
+- Author: liraz engadewo
 - Date: 24 January 2026
