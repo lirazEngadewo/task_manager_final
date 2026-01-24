@@ -37,11 +37,11 @@ Initialize a clean Vite project and prepare the folder structure for development
 
 #### 1.2 Clean Up Default Files
 Remove unnecessary boilerplate to start fresh:
-- [ ] Delete `/src/assets/` folder (remove default logo/icon files)
-- [ ] Delete `/src/App.css` (we'll write our own CSS)
-- [ ] Clear `/src/index.css` and keep it empty (ready for global reset CSS in Phase 2)
-- [ ] Replace `/src/App.jsx` with a minimal app structure (see verification section)
-- [ ] Clean `/public/` folder (remove default favicon if desired)
+- [x] Delete `/src/assets/` folder (remove default logo/icon files)
+- [x] Delete `/src/App.css` (we'll write our own CSS)
+- [x] Clear `/src/index.css` and keep it empty (ready for global reset CSS in Phase 2)
+- [x] Replace `/src/App.jsx` with a minimal app structure (see verification section)
+- [x] Clean `/public/` folder (remove default favicon if desired)
 
 #### 1.3 Create Component Folder Structure
 Create the folder structure for organized components:
@@ -61,15 +61,15 @@ src/
 └── main.jsx (entry point - do not modify)
 ```
 
-- [ ] Create `/src/components/` folder
-- [ ] Create empty placeholder files for all 6 components
+- [x] Create `/src/components/` folder
+- [x] Create empty placeholder files for all 6 components
   - Each file exports a simple functional component: `export default function ComponentName() { return <div>ComponentName</div> }`
 
 #### 1.4 Verify File Structure
-- [ ] Run: `npm run dev`
-- [ ] Confirm app still runs without errors
-- [ ] Check terminal for any ESLint or import warnings
-- [ ] Confirm `/src/components/` folder exists with all 6 component files
+- [x] Run: `npm run dev`
+- [x] Confirm app still runs without errors
+- [x] Check terminal for any ESLint or import warnings
+- [x] Confirm `/src/components/` folder exists with all 6 component files
 
 ### How to Verify Phase 1 Completion
 
@@ -88,6 +88,8 @@ src/
 - Open VS Code terminal and confirm no errors
 - Verify all files listed above exist
 
+**✅ PHASE 1 COMPLETE & VERIFIED**
+
 ---
 
 ## Phase 2: Static Layout (The 'Skeleton')
@@ -101,58 +103,68 @@ Build the visual structure of the app using JSX and CSS. Use hardcoded data to s
 File: `/src/index.css`
 
 This file sets up basic styling for the entire app:
-- [ ] Add CSS reset (remove default margins/padding)
-- [ ] Set font family (e.g., system fonts or sans-serif)
-- [ ] Set base colors and sizes
-- [ ] Ensure responsive mobile-first approach
+- [x] Add CSS reset (remove default margins/padding)
+- [x] Set font family (e.g., system fonts or sans-serif)
+- [x] Set base colors and sizes
+- [x] Ensure responsive mobile-first approach
 
 **Guidance:** Simple reset with basic colors. No framework or preprocessor needed.
+
+**✅ COMPLETED**
 
 #### 2.2 Implement Header.jsx
 File: `/src/components/Header.jsx`
 
-- [ ] Display the app title ("Task Manager")
-- [ ] Center or left-align based on design preference
-- [ ] Add basic styling (e.g., padding, background color)
-- [ ] Ensure no interaction needed (static component)
+- [x] Display the app title ("Task Manager")
+- [x] Center or left-align based on design preference
+- [x] Add basic styling (e.g., padding, background color)
+- [x] Ensure no interaction needed (static component)
 
 **Guidance:** Simple heading with optional subtitle.
+
+**✅ COMPLETED**
 
 #### 2.3 Implement TaskInput.jsx
 File: `/src/components/TaskInput.jsx`
 
-- [ ] Create a text input field for task entry
-- [ ] Add an "Add Task" button next to the input
-- [ ] Style as a row layout (flexbox)
-- [ ] Input should be wide, button should be compact
-- [ ] **No state logic yet** - just the UI structure
+- [x] Create a text input field for task entry
+- [x] Add an "Add Task" button next to the input
+- [x] Style as a row layout (flexbox)
+- [x] Input should be wide, button should be compact
+- [x] **No state logic yet** - just the UI structure
 
 **Guidance:** Use `<input type="text" placeholder="Enter a task...">` and `<button>Add Task</button>`. Props are not yet wired.
+
+**✅ COMPLETED**
 
 #### 2.4 Implement FilterBar.jsx
 File: `/src/components/FilterBar.jsx`
 
-- [ ] Create three filter buttons: "All", "Active", "Completed"
-- [ ] Display as a horizontal row (flexbox)
-- [ ] Style buttons with clear visual separation
-- [ ] One button should be "highlighted" to show current filter (hardcoded "All" for now)
-- [ ] **No click handlers yet** - just the UI
+- [x] Create three filter buttons: "All", "Active", "Completed"
+- [x] Display as a horizontal row (flexbox)
+- [x] Style buttons with clear visual separation
+- [x] One button should be "highlighted" to show current filter (hardcoded "All" for now)
+- [x] **No click handlers yet** - just the UI
 
 **Guidance:** Three `<button>` elements. Use different background/border to show "active" state.
+
+**✅ COMPLETED**
 
 #### 2.5 Implement TaskCounter.jsx
 File: `/src/components/TaskCounter.jsx`
 
-- [ ] Display text like "Active: X" where X is hardcoded to 2 for now
-- [ ] Simple text display with optional styling
+- [x] Display text like "Active: X" where X is hardcoded to 2 for now
+- [x] Simple text display with optional styling
 
 **Guidance:** One `<div>` or `<p>` with hardcoded counter value.
+
+**✅ COMPLETED**
 
 #### 2.6 Implement TaskList.jsx
 File: `/src/components/TaskList.jsx`
 
-- [ ] Create a container for multiple tasks
-- [ ] Use `.map()` to render hardcoded task array
+- [x] Create a container for multiple tasks
+- [x] Use `.map()` to render hardcoded task array
   ```
   const hardcodedTasks = [
     { id: 1, text: "Buy groceries", completed: false },
@@ -160,19 +172,21 @@ File: `/src/components/TaskList.jsx`
     { id: 3, text: "Call dentist", completed: false }
   ]
   ```
-- [ ] Render `<TaskItem>` for each task
-- [ ] Pass task object as a prop to TaskItem
+- [x] Render `<TaskItem>` for each task
+- [x] Pass task object as a prop to TaskItem
 
 **Guidance:** Simple container with a `.map()` loop. No filtering logic yet.
+
+**✅ COMPLETED**
 
 #### 2.7 Implement TaskItem.jsx
 File: `/src/components/TaskItem.jsx`
 
-- [ ] Receive `task` prop from TaskList
-- [ ] Display: Checkbox | Task text | Edit button | Delete button
-- [ ] Style completed tasks with strikethrough and gray color
-- [ ] Style incomplete tasks normally
-- [ ] **No click handlers yet** - just the UI layout
+- [x] Receive `task` prop from TaskList
+- [x] Display: Checkbox | Task text | Edit button | Delete button
+- [x] Style completed tasks with strikethrough and gray color
+- [x] Style incomplete tasks normally
+- [x] **No click handlers yet** - just the UI layout
 
 **Guidance:** 
 ```
@@ -180,19 +194,21 @@ Layout: <input type="checkbox"> <span>Task text</span> <button>Edit</button> <bu
 Styling: If task.completed is true, add strikethrough and opacity/color changes
 ```
 
+**✅ COMPLETED**
+
 #### 2.8 Wire Components into App.jsx
 File: `/src/App.jsx`
 
-- [ ] Import all 6 components
-- [ ] Create a hardcoded tasks array with 3 sample tasks
-- [ ] Define layout structure as per PRD mockup:
+- [x] Import all 6 components
+- [x] Create a hardcoded tasks array with 3 sample tasks
+- [x] Define layout structure as per PRD mockup:
   1. Header at the top
   2. TaskInput below Header
   3. FilterBar below TaskInput
   4. TaskCounter below FilterBar
   5. TaskList below TaskCounter
-- [ ] Pass hardcoded tasks to TaskList and TaskCounter
-- [ ] Create App.css with main layout styles (Flexbox, responsive)
+- [x] Pass hardcoded tasks to TaskList and TaskCounter
+- [x] Create App.css with main layout styles (Flexbox, responsive)
 
 **Guidance:** 
 - Use a container div with flexbox column layout
@@ -200,19 +216,23 @@ File: `/src/App.jsx`
 - Each section should have padding/margin
 - TaskList should be scrollable if needed
 
+**✅ COMPLETED**
+
 #### 2.9 Style CSS for Responsiveness
 File: `/src/App.css`
 
-- [ ] Main app container: flexbox, centered, max-width
-- [ ] Responsive padding/margins
-- [ ] Mobile-first approach (320px+)
-- [ ] Ensure layout works on mobile, tablet, desktop
-- [ ] Strikethrough style for completed tasks
+- [x] Main app container: flexbox, centered, max-width
+- [x] Responsive padding/margins
+- [x] Mobile-first approach (320px+)
+- [x] Ensure layout works on mobile, tablet, desktop
+- [x] Strikethrough style for completed tasks
 
 **Guidance:**
 - Use media queries for larger screens if needed
 - Ensure all elements are touch-friendly on mobile
 - Test with browser dev tools (responsive mode)
+
+**✅ COMPLETED**
 
 ### How to Verify Phase 2 Completion
 
@@ -246,6 +266,8 @@ File: `/src/App.css`
 - Clicking buttons does nothing yet (expected)
 - Input field accepts text (browser default)
 - Checkbox can be clicked but does nothing (expected)
+
+**✅ PHASE 2 COMPLETE & VERIFIED**
 
 ---
 
