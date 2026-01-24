@@ -1,6 +1,4 @@
-export default function FilterBar() {
-  // Hardcoded current filter for now - will be replaced with props in Phase 3
-  const currentFilter = 'All'
+export default function FilterBar({ currentFilter, onFilterChange }) {
   const filters = ['All', 'Active', 'Completed']
 
   return (
@@ -9,6 +7,7 @@ export default function FilterBar() {
         <button
           key={filter}
           className={`filter-button ${currentFilter === filter ? 'filter-button--active' : ''}`}
+          onClick={() => onFilterChange(filter)}
         >
           {filter}
         </button>

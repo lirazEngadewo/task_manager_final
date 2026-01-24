@@ -365,6 +365,19 @@
   list-style: none;
 }
 
+/* Empty state message */
+.empty-state {
+  text-align: center;
+  padding: 3rem 2rem;
+  color: #999;
+  font-size: 1.1rem;
+}
+
+.empty-state p {
+  margin: 0;
+  font-weight: 500;
+}
+
 /* Responsive adjustments */
 @media (max-width: 768px) {
   .task-list-container {
@@ -484,6 +497,59 @@
 
 .task-item-button--delete:hover {
   background-color: #ffe6e6;
+}
+
+/* ========================================
+   TASK ITEM - EDIT MODE
+   ======================================== */
+
+/* Edit mode container */
+.task-item--editing {
+  background-color: #f0f3ff;
+  border: 2px solid #667eea;
+}
+
+/* Edit input field */
+.task-item-edit-input {
+  flex: 1;
+  padding: 0.6rem 0.8rem;
+  font-size: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background-color: white;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  min-width: 0;
+}
+
+.task-item-edit-input:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+/* Save button */
+.task-item-button--save {
+  color: white;
+  background-color: #667eea;
+  border-color: #667eea;
+  font-weight: 600;
+}
+
+.task-item-button--save:hover {
+  background-color: #5568d3;
+  border-color: #5568d3;
+}
+
+/* Cancel button */
+.task-item-button--cancel {
+  color: #666;
+  background-color: white;
+  border-color: #999;
+}
+
+.task-item-button--cancel:hover {
+  background-color: #f5f5f5;
+  border-color: #666;
 }
 
 /* Responsive adjustments */

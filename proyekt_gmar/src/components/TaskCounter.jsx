@@ -1,7 +1,4 @@
-export default function TaskCounter() {
-  // Hardcoded active count for now - will be replaced with props in Phase 3
-  const activeCount = 2
-
+export default function TaskCounter({ activeCount }) {
   return (
     <div className="task-counter-container">
       <p className="task-counter-text">
