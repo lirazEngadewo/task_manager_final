@@ -28,7 +28,6 @@ function App() {
 
   const activeCount = tasks.filter(task => !task.completed).length
 
-  // --- שלב 1: הוספת הלוגיקה של הניקוי ---
   const clearCompleted = () => {
     setTasks(tasks.filter(task => !task.completed))
   }
@@ -91,7 +90,6 @@ function App() {
         onEdit={editTask} 
       />
 
-      {/* Clear Completed Button - appears at bottom only if completed tasks exist */}
       {tasks.some(task => task.completed) && (
         <div className="clear-completed-container">
           <button onClick={clearCompleted} className="clear-completed-button">
